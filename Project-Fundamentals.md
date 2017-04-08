@@ -1,3 +1,7 @@
+## Babel and Webpack
+
+For a brief intro to these concepts, go [here](http://stackoverflow.com/questions/38210938/what-is-the-purpose-of-export-in-react-component-declaration#answer-38211293).
+
 ## CSS Modules
 
 This project uses CSS modules for component styling.  
