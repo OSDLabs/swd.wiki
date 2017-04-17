@@ -1,5 +1,9 @@
 This page aims to give a basic understanding of the various concepts and components used in this project. This allows you to code with better reasoning and eliminates the time and effort required to find learning resources.
 
+## Working of the starter kit used
+
+Check [here](https://github.com/kriasoft/react-starter-kit/wiki/Extremely-detailed-guide-to-how-react-starter-kit-is-wired-and-works,-from-beginning-to-end).
+
 ## Babel and Webpack
 
 For a brief intro to these concepts, go [here](http://stackoverflow.com/questions/38210938/what-is-the-purpose-of-export-in-react-component-declaration#answer-38211293).
