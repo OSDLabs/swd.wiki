@@ -95,4 +95,20 @@ One downside of stylelint is that the autofix feature is not fully mature yet, a
 - [stylelint Homepage](https://stylelint.io/)
 - [Lint your CSS with stylelint](https://css-tricks.com/stylelint/)
 
+## Package Management - Yarn
+
+<img alt="Yarn Logo" src="https://cdn.rawgit.com/grab/front-end-guide/master/images/yarn-logo.png" width="256px" />
+
+If you take a peek into your `node_modules` directory, you will be appalled by the number of directories that are contained in it. Each babel plugin, lodash function, is a package on its own. When you have multiple projects, these packages are duplicated across each project and they are largely similar. Each time you run `npm install` in a new project, these packages are downloaded over and over again even though they already exist in some other project in your computer.
+
+There was also the problem of non-determinism in the installed packages via `npm install`.
+[Yarn](https://yarnpkg.com/) solves these problems. The issue of non-determinism of installed packages is handled via a `yarn.lock` file, which ensures that every install results in the exact same file structure in `node_modules` across all machines. Yarn utilizes a global cache directory within your machine, and packages that have been downloaded before do not have to be downloaded again. This also enables offline installation of dependencies!
+
+The most common Yarn commands can be found [here](https://yarnpkg.com/en/docs/usage). Most other yarn commands are similar to the `npm` equivalents and it is fine to use the `npm` versions instead. One of our favorite commands is `yarn upgrade-interactive` which makes updating dependencies a breeze especially when the modern JavaScript project requires so many dependencies these days. Do check it out!
+
+#### Study Links
+
+- [Yarn Homepage](https://yarnpkg.com/)
+- [Yarn: A new package manager for JavaScript](https://code.facebook.com/posts/1840075619545360)
+
 
