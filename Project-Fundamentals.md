@@ -79,3 +79,20 @@ For the most part, using ESLint is as simple as tweaking a configuration file in
 - [ESLint Homepage](http://eslint.org/)
 - [Airbnb JavaScript Style Guide](https://github.com/airbnb/javascript)
 
+## Linting CSS - stylelint
+
+<img alt="stylelint Logo" src="https://cdn.rawgit.com/grab/front-end-guide/master/images/stylelint-logo.svg" width="256px" />
+
+
+Good CSS is notoriously hard to write. Usage of static analysis tools on CSS can help to maintain our CSS code quality and coding style. For linting CSS, we use stylelint. Like ESLint, stylelint is designed in a very modular fashion, allowing developers to turn rules on/off and write custom plugins for it. Besides CSS, stylelint is able to parse SCSS and has experimental support for Less, which lowers the barrier for most existing code bases to adopt it.
+
+Once you have learnt ESLint, learning stylelint would be effortless considering their similarities. stylelint is currently being used by big companies like [Facebook](https://code.facebook.com/posts/879890885467584/improving-css-quality-at-facebook-and-beyond/), [Github](https://github.com/primer/stylelint-config-primer) and [Wordpress](https://github.com/WordPress-Coding-Standards/stylelint-config-wordpress).
+
+One downside of stylelint is that the autofix feature is not fully mature yet, and is only able to fix for a limited number of rules. However, this issue should improve with time.
+
+#### Study Links
+
+- [stylelint Homepage](https://stylelint.io/)
+- [Lint your CSS with stylelint](https://css-tricks.com/stylelint/)
+
+
