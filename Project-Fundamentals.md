@@ -34,11 +34,7 @@ Try building simple projects like a to-do list, Hacker News clone with pure Reac
 - [Simple React Development in 2017](https://hackernoon.com/simple-react-development-in-2017-113bd563691f)
 - [Presentational and Container Components](https://medium.com/@dan_abramov/smart-and-dumb-components-7ca2f9a7c7d0#.5iexphyg5)
 
-## Complete working of the starter kit used
-
-Check [here](https://github.com/kriasoft/react-starter-kit/wiki/Extremely-detailed-guide-to-how-react-starter-kit-is-wired-and-works,-from-beginning-to-end).
-
-## Babel and Webpack
+## Build system - Babel and Webpack
 
 For a brief intro to these concepts, go [here](http://stackoverflow.com/questions/38210938/what-is-the-purpose-of-export-in-react-component-declaration#answer-38211293).
 
@@ -110,5 +106,9 @@ The most common Yarn commands can be found [here](https://yarnpkg.com/en/docs/us
 
 - [Yarn Homepage](https://yarnpkg.com/)
 - [Yarn: A new package manager for JavaScript](https://code.facebook.com/posts/1840075619545360)
+
+## Complete working of the starter kit used
+
+Check [here](https://github.com/kriasoft/react-starter-kit/wiki/Extremely-detailed-guide-to-how-react-starter-kit-is-wired-and-works,-from-beginning-to-end).
 
 
