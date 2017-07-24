@@ -44,10 +44,21 @@ For a brief intro to these concepts, go [here](http://stackoverflow.com/question
 
 ## CSS Modules
 
-This project uses CSS modules for component styling.  
-For a primer on CSS modules and why it is needed, check [here](https://glenmaddern.com/articles/css-modules).
+<img alt="CSS Modules Logo" src="https://cdn.rawgit.com/grab/front-end-guide/master/images/css-modules-logo.svg" width="256px" />
 
+This project uses CSS modules for component styling.
+CSS modules is an improvement over existing CSS that aims to fix the problem of global namespaces in CSS; it enables you to write styles that are local by default and encapsulated to your component. This feature is achieved via tooling. With CSS modules, large teams can write modular and reusable CSS without fear of conflict or overriding other parts of the app. However, at the end of the day, CSS modules are still being compiled into normal globally-namespaced CSS that browsers recognize, and it is still important to learn and understand how raw CSS works.
+
+For a primer on CSS modules and why it is needed, check [here](https://glenmaddern.com/articles/css-modules).
+ 
 An isomorphic style [loader](https://github.com/kriasoft/isomorphic-style-loader) is used for loading the styles into the React DOM when they are imported into a React component. In other words, it adds the corresponding CSS for a component by adding the 'style' tag in the React DOM for that component.  
 For more clarity, check [this](http://stackoverflow.com/questions/34039826/webpack-style-loader-vs-css-loader).  
 
 To bring it all together and check how the above concepts work with each other, see [this](http://javascriptplayground.com/blog/2016/07/css-modules-webpack-react/).
+
+#### Study Links
+
+- [Learn HTML & CSS course on Codecademy](https://www.codecademy.com/learn/learn-html-css)
+- [Intro to HTML/CSS on Khan Academy](https://www.khanacademy.org/computing/computer-programming/html-css)
+- [CSS Modules Specification](https://github.com/css-modules/css-modules)
+
