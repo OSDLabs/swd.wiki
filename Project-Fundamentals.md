@@ -1,6 +1,8 @@
-This page aims to give a basic understanding of the various concepts and components used in this project. This allows you to code with better reasoning and eliminates the time and effort required to find learning resources.
+It can be overwhelming when starting out on this project because of the sheer number of elements in the modern Javascript ecosystem. In order to get you started as soon as possible, this page has summaries and links to all the concepts used in this project.
 
-## Working of the starter kit used
+ This allows you to quickly start off with bug fixes and improve code understanding while eliminating the time and effort required to find learning resources.
+
+## Complete working of the starter kit used
 
 Check [here](https://github.com/kriasoft/react-starter-kit/wiki/Extremely-detailed-guide-to-how-react-starter-kit-is-wired-and-works,-from-beginning-to-end).
 
