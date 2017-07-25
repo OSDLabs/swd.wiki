@@ -107,6 +107,17 @@ The most common Yarn commands can be found [here](https://yarnpkg.com/en/docs/us
 - [Yarn Homepage](https://yarnpkg.com/)
 - [Yarn: A new package manager for JavaScript](https://code.facebook.com/posts/1840075619545360)
 
+## Continuous Integration
+
+We use [Travis CI](https://travis-ci.com/) for our continuous integration (CI) pipeline. Travis is a highly popular CI on Github. We configured Travis to do the following:
+
+- Run linting for the project.
+- Run unit tests for the project.
+
+#### Study Links
+
+- [Travis Homepage](https://travis-ci.com/)
+
 ## Complete working of the starter kit used
 
 Check [here](https://github.com/kriasoft/react-starter-kit/wiki/Extremely-detailed-guide-to-how-react-starter-kit-is-wired-and-works,-from-beginning-to-end).
