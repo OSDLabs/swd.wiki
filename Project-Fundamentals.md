@@ -68,10 +68,11 @@ Code is read more frequently than it is written. We highly value readability, ma
 
 A linter is a tool to statically analyze code and finds problems with them, potentially preventing bugs/runtime errors and at the same time, enforcing a coding style. Time is saved during pull request reviews when reviewers do not have to leave nitpicky comments on coding style. [ESLint](http://eslint.org/) is a tool for linting JavaScript code that is highly extensible and customizable. Teams can write their own lint rules to enforce their custom styles. We use Airbnb's [`eslint-config-airbnb`](https://www.npmjs.com/package/eslint-config-airbnb) preset, that has already been configured with the common good coding style in the [Airbnb JavaScript style guide](https://github.com/airbnb/javascript).
 
-For the most part, using ESLint is as simple as tweaking a configuration file in your project folder. There's nothing much to learn about ESLint if you're not writing new rules for it. **Just be aware of the errors when they surface and Google it to find out the recommended style.**
+For the most part, using ESLint is as simple as tweaking a configuration file in your project folder. There's nothing much to learn about ESLint if you're not writing new rules for it. **Just be aware of the errors when they surface. Check out the first study link to find solutions for your errors.**
 
 #### Study Links
 
+- [React linting rules](https://github.com/yannickcr/eslint-plugin-react)
 - [ESLint Homepage](http://eslint.org/)
 - [Airbnb JavaScript Style Guide](https://github.com/airbnb/javascript)
 
